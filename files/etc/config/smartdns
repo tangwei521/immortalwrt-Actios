@@ -1,0 +1,36 @@
+config smartdns
+	option enabled '1'
+	option port '5353'
+	option auto_set_dnsmasq '1'
+	option ipv6_server '1'
+	option tcp_server '1'
+	option cache_size '32768'
+	option prefetch_domain '1'
+	option serve_expired '1'
+	option resolve_local_hostnames '0'
+	option log_level 'error'
+
+config server
+	option enabled '1'
+	option type 'tls'
+	option ip 't927277042.6.00p.net'
+	option port '853'
+	option tls_host_verify 't927277042.6.00p.net'
+	option server_group 'jelly'
+
+config server
+	option enabled '1'
+	option type 'https'
+	option ip 'https://d7277042.6.00p.net/gd/h927277042'
+	option http_host 'd7277042.6.00p.net'
+	option server_group 'jelly'
+
+config server
+	option enabled '1'
+	option type 'udp'
+	option ip '223.5.5.5'
+
+config server
+	option enabled '1'
+	option type 'udp'
+	option ip '119.29.29.29'
